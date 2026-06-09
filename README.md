@@ -18,11 +18,16 @@ Hi, I'm Mukul Kumawat, a passionate Data Science and Machine Learning enthusiast
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
-<!-- Snake Game Repo View -->
+<p align="center">
+  <img width="700" src="https://media.tenor.com/rePDfDWO3XoAAAAd/hacking.gif">
+</p>
 
-<div align="center">
-  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
-</div>
+<h1 align="center">Hi 👋, I'm Mukul Kumawat</h1>
+<h3 align="center">Data Scientist | Machine Learning Engineer | Python Developer</h3>
+
+
+
+
 
 ### 🔝 Top Contributed Repo
 ![](https://github-contributor-stats.vercel.app/api?username=mukulkumawat449-commits&limit=5&theme=dark&combine_all_yearly_contributions=true)
