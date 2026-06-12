@@ -18,12 +18,7 @@ Hi, I'm Mukul Kumawat, a passionate Data Science and Machine Learning enthusiast
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
-<p align="center">
-  <img width="700" src="https://media.tenor.com/rePDfDWO3XoAAAAd/hacking.gif">
-</p>
 
-<h1 align="center">Hi 👋, I'm Mukul Kumawat</h1>
-<h3 align="center">Data Scientist | Machine Learning Engineer | Python Developer</h3>
 
 
 
